@@ -34,11 +34,7 @@ class BankAccount {
   }
 
   static getTotalNumberOfAccounts() {
-<<<<<<< HEAD
     return BankAccount.#totalNumberOfAccounts;
-=======
-    return BankAccount.#totalAccounts;
->>>>>>> 4f915a3c37d76c281f4de01182db144ba194dd8c
   }
 }
 
